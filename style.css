@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Tahoma,sans-serif;background:#101010;color:#fff;text-align:center}
+header{padding:18px 10px 10px;background:#171717;border-bottom:1px solid #333}
+h1{margin:10px 0 4px;font-size:28px}
+p{margin:0;color:#bbb}
+.flag{width:120px;height:24px;margin:auto;display:flex;flex-direction:column;border-radius:4px;overflow:hidden}
+.flag span:nth-child(1){height:8px;background:#d01c2e}
+.flag span:nth-child(2){height:8px;background:#111}
+.flag span:nth-child(3){height:8px;background:#239e46}
+.table{position:relative;max-width:720px;height:430px;margin:22px auto 12px;border-radius:24px;background:radial-gradient(circle,#176b3a,#0d3f28);border:8px solid #4b2b16;box-shadow:0 12px 35px #000;display:flex;align-items:center;justify-content:center}
+.center{width:180px;height:120px;border:2px dashed #b8d9bd;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#0b4c2d}
+.played{font-size:48px;margin-top:5px}
+.player{position:absolute;background:#222c;padding:8px 14px;border-radius:12px;font-weight:bold}
+.player b{display:block;color:#ffd34d;margin-top:3px}
+.p1{bottom:10px;left:50%;transform:translateX(-50%)}
+.p2{right:10px;top:50%;transform:translateY(-50%)}
+.p3{top:10px;left:50%;transform:translateX(-50%)}
+.p4{left:10px;top:50%;transform:translateY(-50%)}
+.hand{max-width:720px;margin:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:9px;padding:8px}
+.card{width:66px;height:94px;border:2px solid #ddd;border-radius:9px;background:#fff;color:#111;font-size:22px;font-weight:bold;cursor:pointer;box-shadow:0 3px 8px #000;transition:.15s}
+.card:hover{transform:translateY(-8px)}
+.red{color:#c51f32}
+.controls{display:flex;gap:10px;justify-content:center;margin:15px}
+button{padding:11px 18px;border:0;border-radius:10px;background:#e5b73b;color:#111;font-weight:bold;cursor:pointer}
+footer{padding:20px;color:#888;font-size:13px}
+@media(max-width:600px){.table{height:360px;margin:12px 8px}.card{width:55px;height:80px;font-size:18px}.player{font-size:13px}.center{width:150px}}
